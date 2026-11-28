@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0137-single-number-ii) |
+| [0190-reverse-bits](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0190-reverse-bits) |
 | [0342-power-of-four](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0342-power-of-four) |
 ## Enumeration
 |  |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0190-reverse-bits) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
