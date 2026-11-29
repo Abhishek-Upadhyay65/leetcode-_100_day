@@ -69,12 +69,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0021-merge-two-sorted-lists) |
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0148-sort-list) |
 | [1472-design-browser-history](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/1472-design-browser-history) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0011-container-with-most-water) |
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0283-move-zeroes) |
 | [0680-valid-palindrome-ii](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0680-valid-palindrome-ii) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0451-sort-characters-by-frequency) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0190-reverse-bits) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -261,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0451-sort-characters-by-frequency) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
