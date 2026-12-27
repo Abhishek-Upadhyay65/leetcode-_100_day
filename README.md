@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3099-harshad-number](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/3099-harshad-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abhishek-Upadhyay65/leetcode-_100_day/tree/master/3875-construct-uniform-parity-array-i) |
 ## Greedy
 |  |
